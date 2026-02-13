@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sombin'ny Aina | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span class="brand-letter">S</span><span class="brand-accent">A</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" data-section="home" class="active" data-i18n="nav_home">Accueil</a></li>
+            <li><a href="#about" data-section="about" data-i18n="nav_about">À propos</a></li>
+            <li><a href="#skills" data-section="skills" data-i18n="nav_skills">Compétences</a></li>
+            <li><a href="#portfolio" data-section="portfolio" data-i18n="nav_portfolio">Portfolio</a></li>
+            <li><a href="#contact" data-section="contact" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <select class="lang-selector" aria-label="Language">
+                <option value="fr">FR</option>
+                <option value="en">EN</option>
+            </select>
+            <div class="dark-mode-toggle" id="darkModeToggle">
+                <i class="fas fa-moon"></i>
+                <i class="fas fa-sun"></i>
+            </div>
+        </div>
+        <div class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <div class="social-sidebar">
+        <a href="https://web.facebook.com/sombiniaina.ranaivomanana" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+        <a href="https://github.com/Baby055" class="social-icon"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/sombin-ny-aina-ranaivomanana-32a89739b/" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+
+    <main class="main-content">
+        <section id="home" class="panel">
+            <div class="home-image-wrapper">
+                <img src="images/hacker fondo.jpg" alt="Background" class="home-background-image">
+            </div>
+            <div class="section-container">
+                <div class="home-content">
+                    <h1 class="home-slogan" data-i18n="home_slogan">Eat | Code | Sleep</h1>
+                    <p class="home-subtitle" data-i18n="home_subtitle">Développement · Cybersécurité · Innovation</p>
+                    <a href="#contact" class="btn-primary" data-i18n="home_cta">Me contacter</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="panel">
+            <div class="section-container">
+                <div class="section-label" data-i18n="about_label">À PROPOS</div>
+                <div class="about-layout">
+                    <div class="about-photo-container">
+                        <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Sombin'ny Aina" class="about-photo">
+                        <div class="photo-glow"></div>
+                    </div>
+                    <div class="about-content">
+                        <h2 class="section-title" data-i18n="about_title">Étudiant en Technologie</h2>
+                        <p class="about-description" data-i18n="about_p1">
+                            Étudiant en 2ème de Licence, passionné par la technologie et la programmation.
+                            Je recherche un stage ou une alternance pour mettre en pratique mes connaissances
+                            et contribuer à des projets innovants.
+                        </p>
+                        <p class="about-description" data-i18n="about_p2">
+                            Originaire d'Antananarivo (Madagascar), je combine une solide formation académique
+                            en langues (LEA - Langues Étrangères Appliquées) avec une passion grandissante
+                            pour le développement web et la cybersécurité.
+                        </p>
+                        <div class="about-buttons">
+                            <a href="#contact" class="btn-hire" data-i18n="about_hire">Recrutez-moi</a>
+                            <a href="#" class="btn-download" data-i18n="about_cv">Télécharger mon CV</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="panel">
+            <div class="section-container">
+                <div class="section-label" data-i18n="skills_label">COMPÉTENCES</div>
+                <div class="skills-layout">
+                    <div class="skills-text">
+                        <h2 class="section-title" data-i18n="skills_title">Ce que je maîtrise</h2>
+                        <p class="skills-description" data-i18n="skills_desc">
+                            Passionné par le développement web et la cybersécurité, je maîtrise plusieurs
+                            langages de programmation et outils modernes. J'ai travaillé sur divers projets
+                            académiques et formations pour développer mes compétences techniques.
+                        </p>
+                        <div class="skills-tabs">
+                            <button class="tab-btn active" data-tab="skills" data-i18n="skills_tab_skills">Compétences</button>
+                            <button class="tab-btn" data-tab="tools" data-i18n="skills_tab_tools">Outils</button>
+                        </div>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="tab-content active" id="skills-content">
+                            <div class="skill-icon"><i class="fab fa-js"></i><span>JavaScript</span></div>
+                            <div class="skill-icon"><i class="fab fa-java"></i><span>Java</span></div>
+                            <div class="skill-icon"><i class="fab fa-python"></i><span>Python</span></div>
+                            <div class="skill-icon"><i class="fas fa-database"></i><span>SQL</span></div>
+                            <div class="skill-icon"><i class="fab fa-html5"></i><span>HTML</span></div>
+                            <div class="skill-icon"><i class="fab fa-css3-alt"></i><span>CSS</span></div>
+                            <div class="skill-icon"><i class="fab fa-node-js"></i><span>Node.js</span></div>
+                            <div class="skill-icon"><i class="fab fa-linux"></i><span>Linux</span></div>
+                            <div class="skill-icon"><i class="fas fa-terminal"></i><span>Terminal</span></div>
+                        </div>
+                        <div class="tab-content" id="tools-content">
+                            <div class="skill-icon"><i class="fab fa-windows"></i><span data-i18n="tool_cmd">CMD</span></div>
+                            <div class="skill-icon"><i class="fab fa-windows"></i><span data-i18n="tool_powershell">PowerShell</span></div>
+                            <div class="skill-icon"><i class="fab fa-linux"></i><span>Kali Linux</span></div>
+                            <div class="skill-icon"><i class="fas fa-network-wired"></i><span>nmap</span></div>
+                            <div class="skill-icon"><i class="fas fa-wifi"></i><span>aircrack-ng</span></div>
+                            <div class="skill-icon"><i class="fas fa-bug"></i><span>Metasploit</span></div>
+                            <div class="skill-icon"><i class="fas fa-brain"></i><span>Intelligi</span></div>
+                            <div class="skill-icon"><i class="fas fa-link"></i><span data-i18n="tool_ngrok">ngrok</span></div>
+                            <div class="skill-icon"><i class="fas fa-user-shield"></i><span data-i18n="tool_set">SET (Social Engineering Toolkit)</span></div>
+                            <div class="skill-icon"><i class="fas fa-fish"></i><span data-i18n="tool_zphisher">Zphisher</span></div>
+                            <div class="skill-icon"><i class="fas fa-shield-alt"></i><span data-i18n="tool_cyber">Cybersécurité</span></div>
+                            <div class="skill-icon"><i class="fas fa-code"></i><span>VS Code</span></div>
+                            <div class="skill-icon"><i class="fab fa-git-alt"></i><span>Git</span></div>
+                            <div class="skill-icon"><i class="fab fa-github"></i><span>GitHub</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="panel">
+            <div class="section-container">
+                <div class="section-label" data-i18n="portfolio_label">RÉALISATIONS</div>
+                <div class="portfolio-layout">
+                    <div class="portfolio-text">
+                        <h2 class="section-title" data-i18n="portfolio_title">Portfolio</h2>
+                        <p class="portfolio-quote" data-i18n="portfolio_quote">
+                            "La technologie est au service de l'innovation. Chaque projet est une opportunité
+                            d'apprendre et de créer quelque chose de nouveau."
+                        </p>
+                        <div class="portfolio-featured">
+                            <div class="featured-card">
+                                <div class="featured-bg"></div>
+                                <div class="featured-content">
+                                    <h3 data-i18n="portfolio_featured_title">Projet académique</h3>
+                                    <span data-i18n="portfolio_featured_year">2024</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-grid">
+                        <div class="portfolio-card" style="background: linear-gradient(135deg, #FFD700, #FFA500);">
+                            <div class="card-content">
+                                <h3 data-i18n="work_1_title">Projet web</h3>
+                                <p data-i18n="work_1_desc">Développement front-end</p>
+                            </div>
+                        </div>
+                        <div class="portfolio-card" style="background: linear-gradient(135deg, #90EE90, #32CD32);">
+                            <div class="card-content">
+                                <h3 data-i18n="work_2_title">Application</h3>
+                                <p data-i18n="work_2_desc">JavaScript & Python</p>
+                            </div>
+                        </div>
+                        <div class="portfolio-card" style="background: linear-gradient(135deg, #9370DB, #8A2BE2);">
+                            <div class="card-content">
+                                <h3 data-i18n="work_3_title">Formation</h3>
+                                <p data-i18n="work_3_desc">Cybersécurité (CTF)</p>
+                            </div>
+                        </div>
+                        <div class="portfolio-card" style="background: linear-gradient(135deg, #87CEEB, #4682B4);">
+                            <div class="card-content">
+                                <h3 data-i18n="work_4_title">Exposé</h3>
+                                <p data-i18n="work_4_desc">Présentation académique</p>
+                            </div>
+                        </div>
+                        <div class="portfolio-card" style="background: linear-gradient(135deg, #FF69B4, #FF1493);">
+                            <div class="card-content">
+                                <h3 data-i18n="work_5_title">Scoutisme</h3>
+                                <p data-i18n="work_5_desc">Leadership & animation</p>
+                            </div>
+                        </div>
+                        <div class="portfolio-card" style="background: linear-gradient(135deg, #20B2AA, #008B8B);">
+                            <div class="card-content">
+                                <h3 data-i18n="work_6_title">Bénévolat</h3>
+                                <p data-i18n="work_6_desc">Actions citoyennes</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="panel">
+            <div class="section-container">
+                <div class="section-label" data-i18n="contact_label">CONTACT</div>
+                <div class="contact-layout">
+                    <div class="contact-info">
+                        <h2 class="section-title" data-i18n-html="contact_title_html">Un projet en tête ?<br>Envoyez-moi un message</h2>
+                        <p class="contact-intro" data-i18n="contact_intro">
+                            Contactez-moi et faites-moi savoir comment je peux vous aider.
+                            Remplissez le formulaire et je vous répondrai dès que possible.
+                        </p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <strong data-i18n="contact_address_label">Adresse :</strong>
+                                    <span>Antananarivo, Madagascar</span>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <strong data-i18n="contact_phone_label">Téléphone :</strong>
+                                    <span>+261 38 72 584 31</span>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <strong data-i18n="contact_email_label">Email :</strong>
+                                    <span>hei.sombiniaina@gmail.com</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="social-sidebar">
+                            <a href="https://web.facebook.com/sombiniaina.ranaivomanana" class="social-icon" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+                            <a href="https://github.com/Baby055" class="social-icon" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/sombin-ny-aina-ranaivomanana-32a89739b/" class="social-icon" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="contact-form-container">
+                        <form class="contact-form">
+                            <div class="form-group">
+                                <label><i class="fas fa-user"></i> <span data-i18n="form_name">Nom</span></label>
+                                <input type="text" data-i18n-placeholder="form_name_ph" placeholder="ex : Sombin'ny Aina">
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-envelope"></i> <span data-i18n="form_email">Email</span></label>
+                                <input type="email" data-i18n-placeholder="form_email_ph" placeholder="ex : votre@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-phone"></i> <span data-i18n="form_phone">Téléphone</span></label>
+                                <input type="tel" data-i18n-placeholder="form_phone_ph" placeholder="Numéro de téléphone">
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-comment"></i> <span data-i18n="form_message">Message</span></label>
+                                <textarea data-i18n-placeholder="form_message_ph" placeholder="Écrivez votre message..." rows="5"></textarea>
+                            </div>
+                            <button type="submit" class="btn-send" data-i18n="form_send">Envoyer</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="ficier.js"></script>
+</body>
+</html>
